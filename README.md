@@ -1,4 +1,4 @@
-# Course-Reservation-and-Exam-registration-systems
+# EX-5-Course-Reservation-and-Exam-registration-systems
 
 ## Reg No: 212225230196
 ## Name: Navasri B
