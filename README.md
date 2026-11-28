@@ -59,6 +59,7 @@ Visually express any specific needs of a system and disseminate that information
 Create detailed charts that…
 
 
+<img width="1920" height="1140" alt="Screenshot 2026-11-28 211551" src="https://github.com/user-attachments/assets/2873d8a8-fafe-4ef2-ab3b-aabadb1dfee2" />
 
 
 
@@ -68,6 +69,8 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+
+<img width="1920" height="1140" alt="Screenshot 2026-11-28 212145" src="https://github.com/user-attachments/assets/af8f0b78-4775-44b4-b592-c191a8a3a373" />
 
 
 
@@ -111,6 +114,10 @@ A sequence diagram is a type of intera jon diagram because it describes how- and
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
 
 
+<img width="1920" height="1140" alt="Screenshot 2026-11-28 212903" src="https://github.com/user-attachments/assets/db373a97-7504-4a02-8786-84a7437b4c56" />
+
+
+
 # BENEFITS OF SEQUENCE DIAGRAM
 
 Sequence diagrams can be useful references for businesses and other organizations. Try drawing a sequence diagram to:
@@ -120,9 +127,6 @@ Represent the details of UML use cases.
 Model the logic of a sophisticated procedure, function, or operation. See how objects and components interact with each other to complete a process.
 
 Plan and understand the detailed functionality of an existing or future scenario.
-
-
-
 
 
 
