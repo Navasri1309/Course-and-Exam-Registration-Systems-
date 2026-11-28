@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+## Reg No: 212225230196
+## Name: Navasri B
+## Date: 28/11/2026
 
 
 # AIM:
@@ -40,8 +40,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
-
-
+<img width="1920" height="1140" alt="Screenshot 2026-10-21 113641" src="https://github.com/user-attachments/assets/a6ae61f8-a700-4be8-b84d-b58b35945696" />
 
 
 
@@ -58,6 +57,8 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+
+
 
 
 
@@ -80,6 +81,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1920" height="1140" alt="Screenshot 2026-11-04 135452" src="https://github.com/user-attachments/assets/ea37af9b-dc62-448b-9f30-41ad94d99e89" />
 
 
 
@@ -98,6 +100,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="1920" height="1140" alt="Screenshot 2026-10-27 193050" src="https://github.com/user-attachments/assets/e4399497-22ff-4278-b40e-ca428feb7908" />
 
 
 
